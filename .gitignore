@@ -1,0 +1,51 @@
+# ───────────────
+# Node / Express
+# ───────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ───────────────
+# Environment Variables
+# ───────────────
+.env
+.env.local
+.env.*.local
+
+# ───────────────
+# Build Output
+# ───────────────
+dist/
+build/
+tmp/
+temp/
+
+# ───────────────
+# MongoDB
+# ───────────────
+# Ignore local MongoDB data directories if any
+data/
+dump/
+
+# ───────────────
+# OS / Editor Files
+# ───────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ───────────────
+# Logs
+# ───────────────
+logs/
+*.log
+*.tmp
+
+# ───────────────
+# Misc
+# ───────────────
+*.swp
+*.swo
